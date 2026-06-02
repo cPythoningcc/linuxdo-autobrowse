@@ -1,19 +1,19 @@
-# Security Policy
+# 安全说明
 
-## Local Data
+## 本地数据
 
-This tool stores local runtime state:
+本工具会在本地保存运行状态：
 
-- Chrome profile data in `.chrome-profile/`
-- Per-account visited-topic databases in `account_databases/`
-- Optional run logs
+- `.chrome-profile/`：Chrome/Edge 用户数据目录，可能包含登录状态、Cookie、缓存等浏览器数据。
+- `account_databases/`：按账号保存的已读话题数据库。
+- 运行日志文件。
 
-Do not publish these files. They may contain account identifiers, browsing history, or browser session state.
+请不要公开发布这些文件。它们可能包含账号标识、浏览历史或浏览器会话状态。
 
-## Credentials
+## 凭据
 
-The tool does not ask for, store, or print passwords. Login is completed manually in the visible browser window.
+本工具不会要求、保存或打印密码。登录过程需要你在可见浏览器窗口中手动完成。
 
-## Reporting Issues
+## 反馈问题
 
-Please do not include private logs, cookies, browser profile files, or database contents in public issues. Redact account names and topic URLs if needed.
+提交 issue 或反馈问题时，请不要包含私人日志、Cookie、浏览器 profile 文件或数据库内容。如需提供日志，请先删去账号名、话题链接和其他隐私信息。

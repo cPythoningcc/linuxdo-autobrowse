@@ -1,5 +1,5 @@
-# Python Usage
+# Python 使用说明
 
-The Python version is now documented in [README.md](./README.md).
+Python 版本的使用方式已经统一写在 [README.md](./README.md) 中。
 
-This file is kept as a compatibility pointer for older local notes.
+这个文件保留为旧版本地说明的兼容入口。
