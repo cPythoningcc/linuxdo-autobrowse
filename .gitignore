@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Local browser/profile state
+.chrome-profile/
+
+# Runtime data and privacy-sensitive local state
+account_databases/
+.visited_topics.json
+*.sqlite3
+*.sqlite3-*
+
+# Logs
+*.log
+*.err.log
+
+# Local config/secrets
+.env
+.env.*
+*.local
+
+# Deprecated/local Tampermonkey prototypes
+linuxdo-tampermonkey-diagnostic.user.js
+replace-diagnostic-with-browser.user.js
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
