@@ -32,19 +32,33 @@ If Python is not on `PATH`, set the `PYTHON` environment variable to your Python
 
 ## Quick Start
 
+Windows one-click startup:
+
+1. Double-click `启动自动浏览.cmd`.
+2. Choose a reading pace:
+   - `1` 快速
+   - `2` 中速
+   - `3` 慢速
+
 Windows PowerShell:
 
 ```powershell
 cd path\to\linuxdo-autobrowse
-.\run_python_autobrowse.ps1
+.\run_python_autobrowse.ps1 -Mode fast
+.\run_python_autobrowse.ps1 -Mode medium
+.\run_python_autobrowse.ps1 -Mode slow
 ```
 
 macOS/Linux:
 
 ```sh
 cd path/to/linuxdo-autobrowse
-sh ./run.sh
+sh ./run.sh fast
+sh ./run.sh medium
+sh ./run.sh slow
 ```
+
+The three modes only change reading pace: pause length, scroll distance, bottom stability checks, and per-topic safety time.
 
 Or run Python directly:
 
